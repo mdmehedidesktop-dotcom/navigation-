@@ -18,7 +18,8 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(appBar: AppBar(leading: Icon(Icons.arrow_back),),
+    return Scaffold(appBar: AppBar(
+      leading: Icon(Icons.arrow_back),),
       body: Padding(padding:EdgeInsetsGeometry.all(10),
         child: SingleChildScrollView(
           child: Column(
