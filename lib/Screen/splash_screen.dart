@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:navigaton_screen/Screen/login_screen.dart';
 class Splashscreen extends StatefulWidget {
   const Splashscreen({super.key});
 
@@ -16,6 +17,7 @@ class _SplashscreenState extends State<Splashscreen> {
   }
   timerFun()async{
     await Future.delayed(Duration(seconds: 7)).then((v){
+      Navigator.push(context,MaterialPageRoute(builder: (context)=>LoginScreen()));
 
 
     });
