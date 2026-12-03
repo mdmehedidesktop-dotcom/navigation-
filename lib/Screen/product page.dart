@@ -11,7 +11,9 @@ class _ProductScreenState extends State<ProductScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(leading: Icon(Icons.arrow_back),
-        backgroundColor: Colors.lightBlueAccent,),
+        backgroundColor: Colors.lightBlueAccent,
+        title: Text("Product Page ",style: TextStyle(fontSize: 16),),centerTitle: true,
+      ),
     );
   }
 }
