@@ -12,7 +12,7 @@ class _ProductScreenState extends State<ProductScreen> {
     return Scaffold(
       appBar: AppBar(leading: Icon(Icons.arrow_back),
         backgroundColor: Colors.lightBlueAccent,
-        title: Text("Product Page ",style: TextStyle(fontSize: 16),),centerTitle: true,
+        title: Text("Product Page ",style: TextStyle(fontSize: 20,color: Colors.white),),centerTitle: true,
       ),
     );
   }
