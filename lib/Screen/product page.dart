@@ -10,7 +10,8 @@ class _ProductScreenState extends State<ProductScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(backgroundColor: Colors.lightBlueAccent,),
+      appBar: AppBar(leading: Icon(Icons.arrow_back),
+        backgroundColor: Colors.lightBlueAccent,),
     );
   }
 }
